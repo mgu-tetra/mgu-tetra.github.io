@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2027年 新年のご挨拶 | Tetra</title>
+    <meta name="description" content="あけましておめでとうございます。明治学院大学の情報系サークルTetraから、新年のご挨拶です。">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="2027年 新年のご挨拶 | Tetra">
+    <meta property="og:description" content="あけましておめでとうございます。2027年もTetraをよろしくお願いいたします。">
+    <meta property="og:url" content="https://mgu-tetra.github.io/greeting_newyear_2027.html">
+    <meta property="og:image" content="https://mgu-tetra.github.io/images/greeting_2027_ogp.png">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=Zen+Maru+Gothic:wght@400;500;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style/style.css">
+    <link rel="icon" href="images/official_logo_sq_ske_white.png" type="image/png">
+
+    <style>
+        /* 2027年 (未年) 挨拶ページ専用スタイル */
+        .ny-hero {
+            position: relative;
+            height: calc(100svh - var(--header-height));
+            min-height: 300px;
+            max-height: 960px;
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-end;
+            overflow: hidden;
+            text-align: center;
+        }
+
+        .ny-hero canvas {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+        }
+
+        .ny-message {
+            position: relative;
+            padding: 0 20px clamp(36px, 7vh, 72px);
+            pointer-events: none;
+        }
+
+        .ny-message h1 {
+            font-family: "Zen Maru Gothic", sans-serif;
+            font-size: clamp(30px, 5.2vw, 60px);
+            line-height: 1.45;
+            letter-spacing: 0.06em;
+        }
+
+        .ny-message h1 span,
+        .ny-text span {
+            display: inline-block;
+        }
+
+        .ny-message p {
+            margin-top: 14px;
+            font-family: "Zen Maru Gothic", sans-serif;
+            font-size: clamp(15px, 1.6vw, 20px);
+            letter-spacing: 0.06em;
+            color: #FDD26A;
+        }
+
+        .ny-section {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 88px 20px 0;
+        }
+
+        .ny-section .section-title {
+            margin-bottom: 40px;
+        }
+
+        .ny-events {
+            list-style: none;
+        }
+
+        .ny-event {
+            display: grid;
+            gap: 12px;
+            padding: 32px 0;
+            border-top: 1px solid var(--glass-border);
+        }
+
+        .ny-event time {
+            font-family: "Google Sans", sans-serif;
+            font-size: 20px;
+            font-weight: 700;
+            color: #FDD26A;
+        }
+
+        .ny-event h3 {
+            font-size: 22px;
+            line-height: 1.5;
+            letter-spacing: 0;
+            margin-bottom: 8px;
+        }
+
+        .ny-event p {
+            color: var(--text-secondary);
+            line-height: 1.8;
+        }
+
+        .ny-event img {
+            width: 100%;
+            height: auto;
+            margin-top: 20px;
+            border-radius: var(--radius-l);
+        }
+
+        .ny-event a {
+            display: inline-block;
+            margin-top: 12px;
+            padding: 6px 0;
+            color: #FDD26A;
+            text-decoration: underline;
+            text-underline-offset: 5px;
+        }
+
+        .ny-vision {
+            margin-top: 0;
+            padding-top: 88px;
+        }
+
+        .ny-vision .section-title {
+            margin-bottom: 40px;
+        }
+
+        .ny-vision .activity-image img {
+            aspect-ratio: 4 / 3;
+        }
+
+        .ny-vision .activity-title {
+            line-height: 1.5;
+            letter-spacing: 0;
+        }
+
+        .ny-closing {
+            padding: 24px 20px 120px;
+            text-align: center;
+            font-family: "Zen Maru Gothic", sans-serif;
+            font-size: clamp(18px, 2.4vw, 26px);
+            font-weight: 500;
+            line-height: 1.9;
+        }
+
+        .ny-closing span {
+            display: inline-block;
+        }
+
+        .ny-closing small {
+            display: block;
+            margin-top: 20px;
+            font-size: 15px;
+            color: var(--text-secondary);
+        }
+
+        @media screen and (min-width: 768px) {
+            .ny-event {
+                grid-template-columns: 140px 1fr;
+                gap: 32px;
+                padding: 40px 0;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            .reveal-on-scroll {
+                opacity: 1;
+                transform: none;
+                transition: none;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="header-inner">
+            <a href="index.html" class="logo-box">
+                <img src="images/official_logo_sq_ske_white.png" alt="Tetra">
+            </a>
+
+            <button class="hamburger-btn" aria-label="Menu">
+                <div class="bar"></div>
+                <div class="bar"></div>
+            </button>
+
+            <nav class="desktop-nav">
+                <a href="news/news.html" class="nav-link">News</a>
+                <a href="programming/programming.html" class="nav-link">Programming</a>
+                <a href="graphics/graphics.html" class="nav-link">Graphics</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="ny-hero" id="ny-hero">
+            <canvas id="ny-sheep" role="img" aria-label="ひし形の粒が集まってできた、2027年の干支のひつじ"></canvas>
+            <div class="ny-message">
+                <h1><span>あけまして</span><span>おめでとうございます</span></h1>
+                <p>2027年も、創る楽しさを分かちあう一年に。</p>
+            </div>
+        </section>
+
+        <section class="ny-section">
+            <h2 class="section-title">2026年のTetra</h2>
+            <ol class="ny-events">
+                <li class="ny-event reveal-on-scroll">
+                    <time datetime="2026-04">4月</time>
+                    <div>
+                        <h3>新メンバーの募集をスタート</h3>
+                        <p>白金キャンパスでのビラ配布と、横浜キャンパスでのブース設置で、新入生のみなさんをお迎えしました。</p>
+                    </div>
+                </li>
+                <li class="ny-event reveal-on-scroll">
+                    <time datetime="2026-05-24">5月24日</time>
+                    <div>
+                        <h3>戸塚まつりで「名探偵テトラ」を開催</h3>
+                        <p>のべ460人を超える方にご来場いただきました。遊びに来てくださったみなさん、ありがとうございました。</p>
+                        <img src="images/greeting_2027_conan.jpg" width="1280" height="905" loading="lazy"
+                            alt="「名探偵テトラ 11号館からの脱出」のメインビジュアル">
+                    </div>
+                </li>
+                <li class="ny-event reveal-on-scroll">
+                    <time datetime="2026-05-28">5月28日</time>
+                    <div>
+                        <h3>「MagiCode」をWebで公開</h3>
+                        <p>名探偵テトラの最終問題だったゲームを、このサイトで遊べるようにしました。その後スマートフォンにも対応しています。お正月のおともにどうぞ。</p>
+                        <a href="programming/game/magicode.html">MagiCodeで遊ぶ</a>
+                        <img src="images/magicode_cover.png" width="1536" height="1024" loading="lazy"
+                            alt="MagiCodeのタイトル画面">
+                    </div>
+                </li>
+            </ol>
+        </section>
+
+        <section class="future-activities ny-vision">
+            <h2 class="section-title">2027年の抱負</h2>
+
+            <div class="activity-block reveal-on-scroll">
+                <div class="activity-content">
+                    <h3 class="activity-title">つくったものを、もっと多くの人へ</h3>
+                    <p class="activity-desc">
+                        戸塚まつりでは、自分たちの作品で誰かが楽しんでくれる嬉しさを知りました。
+                        2027年も、プログラミングとグラフィックスの力を合わせて、遊んで、触れて、楽しんでもらえる作品を届けます。
+                    </p>
+                </div>
+                <div class="activity-image">
+                    <img src="images/image6.jpg" loading="lazy" alt="ノートPCを囲んで制作するメンバー">
+                </div>
+            </div>
+
+            <div class="activity-block reveal-on-scroll">
+                <div class="activity-content">
+                    <h3 class="activity-title">はじめての人も、一緒に</h3>
+                    <p class="activity-desc">
+                        経験の有無にかかわらず、「つくってみたい」と思ったときに仲間と始められる場所でありたい。
+                        教えあい、学びあいながら、一人ひとりの「できた」を増やしていきます。
+                    </p>
+                </div>
+                <div class="activity-image">
+                    <img src="images/image7.jpg" loading="lazy" alt="黒板の前に集まって活動するメンバー">
+                </div>
+            </div>
+        </section>
+
+        <p class="ny-closing">
+            <span>本年もTetraを</span><span>よろしくお願いいたします。</span>
+            <small>2027年 元旦　Tetra 一同</small>
+        </p>
+    </main>
+
+    <script>
+        // ひし形の粒が集まってひつじになる。触れるとほどけて、また集まる。
+        (() => {
+            const hero = document.getElementById('ny-hero');
+            const canvas = document.getElementById('ny-sheep');
+            const message = hero.querySelector('.ny-message');
+            const ctx = canvas.getContext('2d');
+            const still = window.matchMedia('(prefers-reduced-motion: reduce)');
+            const W = 500, H = 410, STEP = 7;
+            const COLORS = ['#FFFFFF', '#D9D4C8', '#FDB931', '#B9822B'];
+
+            // 1. 下絵を描き、色ごとに粒の位置を拾う (R値 = COLORSの番号 + 1 を 60 倍したもの)
+            function samplePoints() {
+                const c = document.createElement('canvas');
+                c.width = W;
+                c.height = H;
+                const g = c.getContext('2d', { willReadFrequently: true });
+                const ink = n => `rgb(${n * 60},0,0)`;
+                const blob = (x, y, rx, ry, rot = 0) => {
+                    g.beginPath();
+                    g.ellipse(x, y, rx, ry, rot, 0, Math.PI * 2);
+                    g.fill();
+                };
+                const spiral = (x, y, r, turns, start, dir = 1) => {
+                    g.beginPath();
+                    for (let t = 0; t <= 1; t += 0.02) {
+                        const a = start + dir * t * turns * Math.PI * 2;
+                        const d = r * (1 - t * 0.85);
+                        g.lineTo(x + Math.cos(a) * d, y + Math.sin(a) * d);
+                    }
+                    g.stroke();
+                };
+
+                g.translate(-88, -78);
+
+                // 脚
+                g.fillStyle = ink(4);
+                [[205, 24], [262, 24], [372, 24], [426, 24]].forEach(([x, w]) => g.fillRect(x, 350, w, 125));
+
+                // 毛
+                g.fillStyle = ink(1);
+                blob(315, 250, 170, 110);
+                for (let i = 0; i < 13; i++) {
+                    const a = i / 13 * Math.PI * 2;
+                    blob(315 + Math.cos(a) * 160, 250 + Math.sin(a) * 100, 48, 46);
+                }
+                // 毛のうず (抜きで表現)
+                g.globalCompositeOperation = 'destination-out';
+                g.lineWidth = 9;
+                g.lineCap = 'round';
+                [[215, 215], [310, 190], [265, 300], [365, 290]].forEach(([x, y], i) => spiral(x, y, 40, 1.4, i));
+                // 顔のまわりのすき間
+                blob(496, 236, 62, 90, -0.5);
+                g.globalCompositeOperation = 'source-over';
+
+                // 顔と耳
+                g.fillStyle = ink(4);
+                blob(506, 240, 50, 80, -0.5);
+                // 前髪
+                g.fillStyle = ink(1);
+                blob(462, 148, 36, 24);
+                blob(494, 160, 24, 18);
+                // 角
+                g.globalCompositeOperation = 'destination-out';
+                blob(440, 208, 53, 53);
+                g.globalCompositeOperation = 'source-over';
+                g.strokeStyle = ink(3);
+                g.lineWidth = 19;
+                spiral(440, 208, 40, 1.25, -0.9, -1);
+                // 目
+                g.globalCompositeOperation = 'destination-out';
+                blob(514, 224, 10, 12);
+
+                const data = g.getImageData(0, 0, W, H).data;
+                const points = [];
+                for (let y = 0; y < H; y += STEP) {
+                    for (let x = (y / STEP % 2) * STEP / 2; x < W; x += STEP) {
+                        const i = (y * W + Math.floor(x)) * 4;
+                        if (data[i + 3] < 200) continue;
+                        let color = Math.round(data[i] / 60) - 1;
+                        if (color === 0 && Math.random() < 0.35) color = 1;
+                        points.push({ hx: x, hy: y, color });
+                    }
+                }
+                return points;
+            }
+
+            const points = samplePoints();
+            let w, h, scale, ox, oy, frame = 0, visible = true;
+            const pointer = { x: -9999, y: -9999 };
+
+            function layout() {
+                const dpr = Math.min(window.devicePixelRatio || 1, 2);
+                w = hero.clientWidth;
+                h = hero.clientHeight;
+                canvas.width = w * dpr;
+                canvas.height = h * dpr;
+                ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+                // 文字の上に残った空間へひつじを収める
+                const room = message.offsetTop;
+                scale = Math.min((w - 32) / W, (room - 32) / H, 1.25);
+                ox = (w - W * scale) / 2;
+                oy = Math.max(12, (room - H * scale) / 2);
+                points.forEach(p => {
+                    p.tx = ox + p.hx * scale;
+                    p.ty = oy + p.hy * scale;
+                });
+            }
+
+            function draw() {
+                ctx.clearRect(0, 0, w, h);
+                const r = STEP * scale * 0.52;
+                COLORS.forEach((color, n) => {
+                    ctx.fillStyle = color;
+                    ctx.beginPath();
+                    points.forEach(p => {
+                        if (p.color !== n) return;
+                        ctx.moveTo(p.x, p.y - r);
+                        ctx.lineTo(p.x + r, p.y);
+                        ctx.lineTo(p.x, p.y + r);
+                        ctx.lineTo(p.x - r, p.y);
+                        ctx.closePath();
+                    });
+                    ctx.fill();
+                });
+            }
+
+            let last = 0;
+            function tick(now) {
+                const dt = Math.min((now - last) / 16.7, 2);
+                last = now;
+                const breathe = Math.sin(now / 900) * 2.5;
+                const reach = 60 * Math.max(scale, 0.6);
+                points.forEach(p => {
+                    const ty = p.ty + (p.color < 3 ? breathe : 0);
+                    p.vx += (p.tx - p.x) * p.k * dt;
+                    p.vy += (ty - p.y) * p.k * dt;
+                    const dx = p.x - pointer.x, dy = p.y - pointer.y;
+                    const d = Math.hypot(dx, dy);
+                    if (d < reach && d > 0) {
+                        const f = (1 - d / reach) * 1.6 * dt;
+                        p.vx += dx / d * f;
+                        p.vy += dy / d * f;
+                    }
+                    const drag = Math.pow(0.88, dt);
+                    p.vx *= drag;
+                    p.vy *= drag;
+                    p.x += p.vx * dt;
+                    p.y += p.vy * dt;
+                });
+                draw();
+                frame = requestAnimationFrame(tick);
+            }
+
+            function settle() {
+                points.forEach(p => { p.x = p.tx; p.y = p.ty; p.vx = p.vy = 0; });
+                draw();
+            }
+
+            function update() {
+                cancelAnimationFrame(frame);
+                if (still.matches) {
+                    settle();
+                } else if (visible) {
+                    last = performance.now();
+                    frame = requestAnimationFrame(tick);
+                }
+            }
+
+            layout();
+            points.forEach(p => {
+                p.x = Math.random() * w;
+                p.y = -Math.random() * h * 0.9;
+                p.vx = p.vy = 0;
+                p.k = 0.004 + Math.random() * 0.008;
+            });
+            update();
+
+            new ResizeObserver(() => { layout(); if (still.matches) settle(); else draw(); }).observe(hero);
+            // Webフォント適用で文字の高さが変わるため、読み込み後に置き直す
+            document.fonts.ready.then(() => { layout(); if (still.matches) settle(); });
+            still.addEventListener('change', update);
+            new IntersectionObserver(([entry]) => {
+                visible = entry.isIntersecting;
+                update();
+            }).observe(hero);
+
+            const locate = e => {
+                const rect = canvas.getBoundingClientRect();
+                pointer.x = e.clientX - rect.left;
+                pointer.y = e.clientY - rect.top;
+            };
+            const leave = () => { pointer.x = pointer.y = -9999; };
+            hero.addEventListener('pointermove', locate);
+            hero.addEventListener('pointerleave', leave);
+            hero.addEventListener('pointercancel', leave);
+            hero.addEventListener('click', e => {
+                if (still.matches) return;
+                const rect = canvas.getBoundingClientRect();
+                const x = e.clientX - rect.left, y = e.clientY - rect.top;
+                points.forEach(p => {
+                    const a = Math.atan2(p.y - y, p.x - x) + (Math.random() - 0.5);
+                    const v = 12 + Math.random() * 26;
+                    p.vx += Math.cos(a) * v;
+                    p.vy += Math.sin(a) * v;
+                });
+            });
+        })();
+    </script>
+
+    <!-- Mobile Navigation Overlay -->
+    <div class="mobile-nav-overlay">
+        <div class="mobile-nav-content">
+            <nav class="mobile-nav-links">
+                <a href="index.html" class="mobile-link">Home</a>
+                <a href="news/news.html" class="mobile-link">News</a>
+                <a href="programming/programming.html" class="mobile-link">Programming</a>
+                <a href="graphics/graphics.html" class="mobile-link">Graphics</a>
+            </nav>
+            <div class="mobile-socials">
+                <a href="https://www.instagram.com/tetra.00000100/"><img src="images/Instagram_Glyph_White.png"
+                        alt="Instagram"></a>
+                <a href="https://x.com/Tetra00000100"><img src="images/x_logo-white.png" alt="X"></a>
+                <a href="https://www.youtube.com/@Tetra.0100"><img src="images/youtube_social_square_dark.png"
+                        alt="YouTube" style="filter: invert(1);"></a>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="social-links">
+            <a href="https://www.instagram.com/tetra.00000100/"><img src="images/Instagram_Glyph_White.png"
+                    alt="Instagram"></a>
+            <a href="https://x.com/Tetra00000100"><img src="images/x_logo-white.png" alt="X"></a>
+            <a href="https://www.youtube.com/@Tetra.0100"><img src="images/youtube_social_square_dark.png" alt="YouTube"
+                    style="filter: invert(1);"></a>
+        </div>
+        <p class="copyright">&copy; Tetra Meiji Gakuin Univ.</p>
+    </footer>
+
+    <script src="script/script.js" type="module"></script>
+</body>
+
+</html>

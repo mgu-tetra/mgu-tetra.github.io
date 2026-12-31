@@ -1,5 +1,14 @@
 [
   {
+    "id": "greeting-2027",
+    "date": "2027.01.01",
+    "label": "Greeting",
+    "type": "event",
+    "title": "2027年 新年のご挨拶",
+    "publishAt": "2027-01-01T00:00:00+09:00",
+    "url": "./greeting_newyear_2027.html"
+  },
+  {
     "id": "MagiCode",
     "date": "2026.05.28",
     "label": "Info",
